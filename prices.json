@@ -2,7 +2,7 @@
   "products": {},
   "watches": {
     "Techbuyer SATA HDD": {
-      "last_checked": "2026-12-21 18:36",
+      "last_checked": "2026-12-22 16:28",
       "best_eur_per_tb": 20.78,
       "matched": 48,
       "threshold": 25.0,
@@ -207,7 +207,7 @@
       "last_error": "scrape returned no products"
     },
     "Renewtech SATA HDD": {
-      "last_checked": "2026-12-21 18:36",
+      "last_checked": "2026-12-22 16:28",
       "best_eur_per_tb": 31.5,
       "matched": 7,
       "threshold": 25.0,
@@ -398,18 +398,12 @@
       "last_error": "scrape returned no products"
     },
     "ServerShop24 SATA HDD": {
-      "last_checked": "2026-12-21 18:36",
+      "last_checked": "2026-12-22 16:28",
       "best_eur_per_tb": 25.21,
       "matched": 5,
       "threshold": 25.0,
       "deals": {},
       "history": [
-        {
-          "date": "2026-11-21",
-          "best_eur_per_tb": 25.21,
-          "matched": 9,
-          "basis": "eur_incl_lv_vat"
-        },
         {
           "date": "2026-11-22",
           "best_eur_per_tb": 25.21,
@@ -580,6 +574,12 @@
         },
         {
           "date": "2026-12-21",
+          "best_eur_per_tb": 25.21,
+          "matched": 5,
+          "basis": "eur_incl_lv_vat"
+        },
+        {
+          "date": "2026-12-22",
           "best_eur_per_tb": 25.21,
           "matched": 5,
           "basis": "eur_incl_lv_vat"
@@ -587,18 +587,12 @@
       ]
     },
     "Gekko SATA HDD": {
-      "last_checked": "2026-12-21 18:36",
+      "last_checked": "2026-12-22 16:28",
       "best_eur_per_tb": 26.41,
       "matched": 7,
       "threshold": 25.0,
       "deals": {},
       "history": [
-        {
-          "date": "2026-11-21",
-          "best_eur_per_tb": 26.41,
-          "matched": 5,
-          "basis": "eur_incl_lv_vat"
-        },
         {
           "date": "2026-11-22",
           "best_eur_per_tb": 26.41,
@@ -772,22 +766,22 @@
           "best_eur_per_tb": 26.41,
           "matched": 7,
           "basis": "eur_incl_lv_vat"
+        },
+        {
+          "date": "2026-12-22",
+          "best_eur_per_tb": 26.41,
+          "matched": 7,
+          "basis": "eur_incl_lv_vat"
         }
       ]
     },
     "Datablocks SATA HDD": {
-      "last_checked": "2026-12-21 18:36",
+      "last_checked": "2026-12-22 16:28",
       "best_eur_per_tb": 27.45,
       "matched": 8,
       "threshold": 25.0,
       "deals": {},
       "history": [
-        {
-          "date": "2026-11-20",
-          "best_eur_per_tb": 25.71,
-          "matched": 9,
-          "basis": "eur_incl_lv_vat"
-        },
         {
           "date": "2026-11-21",
           "best_eur_per_tb": 25.71,
@@ -958,6 +952,12 @@
         },
         {
           "date": "2026-12-21",
+          "best_eur_per_tb": 27.45,
+          "matched": 8,
+          "basis": "eur_incl_lv_vat"
+        },
+        {
+          "date": "2026-12-22",
           "best_eur_per_tb": 27.45,
           "matched": 8,
           "basis": "eur_incl_lv_vat"
