@@ -2,7 +2,7 @@
   "products": {},
   "watches": {
     "Techbuyer SATA HDD": {
-      "last_checked": "2026-12-22 16:28",
+      "last_checked": "2026-12-23 13:59",
       "best_eur_per_tb": 20.78,
       "matched": 48,
       "threshold": 25.0,
@@ -207,7 +207,7 @@
       "last_error": "scrape returned no products"
     },
     "Renewtech SATA HDD": {
-      "last_checked": "2026-12-22 16:28",
+      "last_checked": "2026-12-23 13:59",
       "best_eur_per_tb": 31.5,
       "matched": 7,
       "threshold": 25.0,
@@ -398,18 +398,39 @@
       "last_error": "scrape returned no products"
     },
     "ServerShop24 SATA HDD": {
-      "last_checked": "2026-12-22 16:28",
+      "last_checked": "2026-12-23 13:59",
       "best_eur_per_tb": 25.21,
-      "matched": 5,
-      "threshold": 25.0,
-      "deals": {},
-      "history": [
-        {
-          "date": "2026-11-22",
-          "best_eur_per_tb": 25.21,
-          "matched": 9,
-          "basis": "eur_incl_lv_vat"
+      "matched": 4,
+      "threshold": 30.0,
+      "deals": {
+        "41264": {
+          "name": "Western Digital Ultrastar DC HC510 10TB 6G 7.2K SATA (512e) 3.5\" LFF Festplatte / Hard Disk - HUH721010ALE600",
+          "price": 252.09,
+          "tb": 10.0,
+          "per_tb": 25.21,
+          "eur_price": 323.32,
+          "eur_per_tb": 32.33,
+          "eur_net_price": 252.09,
+          "eur_net_per_tb": 25.21,
+          "eur_shipping": null,
+          "shop_price": 299.99,
+          "shop_shipping": 17.99
         },
+        "44765": {
+          "name": "HPE 14TB 6G 7.2K SATA (512e) 3.5\" LFF Festplatte / Hard Disk with Low Profile Carrier - P11519-001 / P09165R-B21",
+          "price": 378.14,
+          "tb": 14.0,
+          "per_tb": 27.01,
+          "eur_price": 475.84,
+          "eur_per_tb": 33.99,
+          "eur_net_price": 378.14,
+          "eur_net_per_tb": 27.01,
+          "eur_shipping": null,
+          "shop_price": 449.99,
+          "shop_shipping": 17.99
+        }
+      },
+      "history": [
         {
           "date": "2026-11-23",
           "best_eur_per_tb": 25.21,
@@ -582,23 +603,50 @@
           "date": "2026-12-22",
           "best_eur_per_tb": 25.21,
           "matched": 5,
+          "basis": "eur_incl_lv_vat"
+        },
+        {
+          "date": "2026-12-23",
+          "best_eur_per_tb": 25.21,
+          "matched": 4,
           "basis": "eur_incl_lv_vat"
         }
       ]
     },
     "Gekko SATA HDD": {
-      "last_checked": "2026-12-22 16:28",
+      "last_checked": "2026-12-23 14:00",
       "best_eur_per_tb": 26.41,
       "matched": 7,
-      "threshold": 25.0,
-      "deals": {},
-      "history": [
-        {
-          "date": "2026-11-22",
-          "best_eur_per_tb": 26.41,
-          "matched": 5,
-          "basis": "eur_incl_lv_vat"
+      "threshold": 30.0,
+      "deals": {
+        "50024879": {
+          "name": "Toshiba MG07ACA 14TB 6G 7.2k 4Kn 4096 3.5\" SATA hard drive - HDEPW20GEA51 MG07ACA14TA",
+          "price": 369.75,
+          "tb": 14.0,
+          "per_tb": 26.41,
+          "eur_price": 472.77,
+          "eur_per_tb": 33.77,
+          "eur_net_price": 369.75,
+          "eur_net_per_tb": 26.41,
+          "eur_shipping": null,
+          "shop_price": 440.0,
+          "shop_shipping": 24.95
         },
+        "50023215": {
+          "name": "HPE SATA-Festplatte 10TB 7,2k SATA 6G 512e LFF - P11184-001 P09797-B21",
+          "price": 287.39,
+          "tb": 10.0,
+          "per_tb": 28.74,
+          "eur_price": 373.12,
+          "eur_per_tb": 37.31,
+          "eur_net_price": 287.39,
+          "eur_net_per_tb": 28.74,
+          "eur_shipping": null,
+          "shop_price": 341.99,
+          "shop_shipping": 24.95
+        }
+      },
+      "history": [
         {
           "date": "2026-11-23",
           "best_eur_per_tb": 26.41,
@@ -769,6 +817,12 @@
         },
         {
           "date": "2026-12-22",
+          "best_eur_per_tb": 26.41,
+          "matched": 7,
+          "basis": "eur_incl_lv_vat"
+        },
+        {
+          "date": "2026-12-23",
           "best_eur_per_tb": 26.41,
           "matched": 7,
           "basis": "eur_incl_lv_vat"
@@ -776,18 +830,78 @@
       ]
     },
     "Datablocks SATA HDD": {
-      "last_checked": "2026-12-22 16:28",
+      "last_checked": "2026-12-23 14:00",
       "best_eur_per_tb": 27.45,
       "matched": 8,
-      "threshold": 25.0,
-      "deals": {},
-      "history": [
-        {
-          "date": "2026-11-21",
-          "best_eur_per_tb": 25.71,
-          "matched": 9,
-          "basis": "eur_incl_lv_vat"
+      "threshold": 30.0,
+      "deals": {
+        "ST28000NM001C": {
+          "name": "Seagate Exos 28 TB SATA Recertified Hard Drive - ST28000NM001C",
+          "price": 929.99,
+          "tb": 28.0,
+          "per_tb": 33.21,
+          "eur_price": 945.49,
+          "eur_per_tb": 33.77,
+          "eur_net_price": 768.59,
+          "eur_net_per_tb": 27.45,
+          "eur_shipping": null,
+          "shop_price": 1125.29,
+          "shop_shipping": 15.5
         },
+        "ST18000NM002C": {
+          "name": "Seagate Exos 18 TB SATA Recertified Hard Drive - ST18000NM002C",
+          "price": 599.99,
+          "tb": 18.0,
+          "per_tb": 33.33,
+          "eur_price": 615.49,
+          "eur_per_tb": 34.19,
+          "eur_net_price": 495.86,
+          "eur_net_per_tb": 27.55,
+          "eur_shipping": null,
+          "shop_price": 725.99,
+          "shop_shipping": 15.5
+        },
+        "ST26000NM001C": {
+          "name": "Seagate Exos 26 TB SATA Recertified Hard Drive - ST26000NM001C",
+          "price": 879.99,
+          "tb": 26.0,
+          "per_tb": 33.85,
+          "eur_price": 895.48,
+          "eur_per_tb": 34.44,
+          "eur_net_price": 727.26,
+          "eur_net_per_tb": 27.97,
+          "eur_shipping": null,
+          "shop_price": 1064.79,
+          "shop_shipping": 15.5
+        },
+        "ST20000NM002C": {
+          "name": "Seagate Exos 20 TB SATA Recertified Hard Drive - ST20000NM002C",
+          "price": 689.99,
+          "tb": 20.0,
+          "per_tb": 34.5,
+          "eur_price": 705.49,
+          "eur_per_tb": 35.27,
+          "eur_net_price": 570.24,
+          "eur_net_per_tb": 28.51,
+          "eur_shipping": null,
+          "shop_price": 834.89,
+          "shop_shipping": 15.5
+        },
+        "ST8000NM017B": {
+          "name": "Seagate Exos 7E10 8 TB SATA Recertified Hard Drive - ST8000NM017B",
+          "price": 289.99,
+          "tb": 8.0,
+          "per_tb": 36.25,
+          "eur_price": 305.49,
+          "eur_per_tb": 38.19,
+          "eur_net_price": 239.66,
+          "eur_net_per_tb": 29.96,
+          "eur_shipping": null,
+          "shop_price": 350.89,
+          "shop_shipping": 15.5
+        }
+      },
+      "history": [
         {
           "date": "2026-11-22",
           "best_eur_per_tb": 25.71,
@@ -958,6 +1072,12 @@
         },
         {
           "date": "2026-12-22",
+          "best_eur_per_tb": 27.45,
+          "matched": 8,
+          "basis": "eur_incl_lv_vat"
+        },
+        {
+          "date": "2026-12-23",
           "best_eur_per_tb": 27.45,
           "matched": 8,
           "basis": "eur_incl_lv_vat"
