@@ -109,7 +109,7 @@ class TestLatvianVat(unittest.TestCase):
 
     def test_threshold_is_measured_before_tax_and_delivery(self):
         """The bar is bare goods ex-VAT, so tax and delivery cannot change who alerts."""
-        self.assertAlmostEqual(tracker.MAX_EUR_PER_TB, 25.00, places=2)
+        self.assertAlmostEqual(tracker.MAX_EUR_PER_TB, 30.00, places=2)
 
 
 class TestShelfPrice(unittest.TestCase):
@@ -272,9 +272,9 @@ class TestThresholdBasis(unittest.TestCase):
 
     def _rank(self, shipping):
         items = [{"item_id": "cheap", "item_name": "Seagate 20TB SATA 6Gbps HDD",
-                  "price": 480.0, "in_stock": True},
+                  "price": 580.0, "in_stock": True},
                  {"item_id": "dear", "item_name": "Toshiba 4TB SATA 6Gbps HDD",
-                  "price": 110.0, "in_stock": True}]  # 27.50/TB, over the bar
+                  "price": 130.0, "in_stock": True}]  # 32.50/TB, over the bar
         return tracker.rank_by_price_per_tb(items, SERVERSHOP, RATES, shipping=shipping)
 
     def test_ranking_order_is_unaffected_by_delivery(self):
@@ -287,7 +287,7 @@ class TestThresholdBasis(unittest.TestCase):
                          sorted(d["eur_net_per_tb"] for d in ranked))
 
     def test_a_drive_qualifies_on_goods_alone(self):
-        """24.25/TB of goods clears a 25.00 bar even though delivery lifts the
+        """29.00/TB of goods clears a 30.00 bar even though delivery lifts the
         delivered figure well past it."""
         ranked = self._rank(17.99)
         cheap = next(d for d in ranked if d["sku"] == "cheap")
@@ -416,12 +416,12 @@ class TestSummariesHideOverThreshold(unittest.TestCase):
     # A single EUR shop with no sitemap/stock check keeps the harness offline.
     WATCH = SERVERSHOP
     NAME = SERVERSHOP["name"]
-    # 20TB @ €480 net = €24.00/TB (under €25); 4TB @ €110 = €27.50/TB (over).
+    # 20TB @ €480 net = €24.00/TB (under €30); 4TB @ €130 = €32.50/TB (over).
     ITEMS = [
         {"item_id": "under", "item_name": "HGST 20TB SATA 6Gbps HDD",
          "price": 480.0, "in_stock": True, "url": "https://x/under"},
         {"item_id": "over", "item_name": "Toshiba 4TB SATA 6Gbps HDD",
-         "price": 110.0, "in_stock": True, "url": "https://x/over"},
+         "price": 130.0, "in_stock": True, "url": "https://x/over"},
     ]
 
     def _run(self, weekly=False, manual=False, prev=None):

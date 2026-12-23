@@ -34,7 +34,7 @@ LV_VAT_RATE = 0.21
 # real cost is visible, but they never decide who alerts or who ranks first: delivery is
 # a flat per-order charge, so folding it in would reorder the list by capacity rather
 # than by value, and a shop changing its delivery table would fire price alerts.
-MAX_EUR_PER_TB = 25.0
+MAX_EUR_PER_TB = 30.0
 
 # Category watches: scrape a whole listing, rank by price per TB, alert on cheap drives.
 #   source            -- which parser to use (see PARSERS)
